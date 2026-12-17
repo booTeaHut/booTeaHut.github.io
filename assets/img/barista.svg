@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 384" aria-hidden="true">
+ <style>
+  *{stroke-linejoin:round;stroke-linecap:round}
+  .ink{stroke:#391525;stroke-width:3.6}
+  .fine{stroke:#391525;stroke-width:2.1;fill:none}
+  .rim{stroke:#ffe0ad;stroke-width:2.1;fill:none}
+  .glint{fill:#fffbdd}
+  @media(prefers-reduced-motion:no-preference){
+    #tail{animation:sway 5s ease-in-out infinite alternate;transform-origin:159px 57px}
+    #offer{animation:offer 6.5s ease-in-out infinite;transform-origin:287px 255px}
+    #carry{animation:hold 6.5s ease-in-out infinite;transform-origin:343px 199px}
+    #spark{animation:light 4s ease-in-out infinite;transform-origin:405px 138px}
+    #hoop{animation:swing 4s ease-in-out infinite alternate;transform-origin:172px 95px}
+  }
+  @keyframes sway{to{transform:rotate(2.5deg)}}
+  @keyframes offer{0%,20%,84%,100%{transform:rotate(0)}46%,56%{transform:rotate(5deg)}}
+  @keyframes hold{0%,20%,84%,100%{transform:rotate(0)}46%,56%{transform:rotate(-5deg)}}
+  @keyframes light{54%{opacity:.4;transform:scale(.54)}}
+  @keyframes swing{to{transform:rotate(7deg)}}
+ </style>
+ <defs>
+  <linearGradient id="tan" x2=".86" y2=".25"><stop stop-color="#de6a53"/><stop offset=".48" stop-color="#f88a66"/><stop offset="1" stop-color="#ffb782"/></linearGradient>
+  <linearGradient id="lit" x2=".92" y2=".18"><stop stop-color="#ee7d60"/><stop offset=".65" stop-color="#ffae7e"/><stop offset="1" stop-color="#ffcc90"/></linearGradient>
+  <linearGradient id="suit" x1=".24" y1=".9" x2=".58" y2=".1"><stop stop-color="#cc2253"/><stop offset="1" stop-color="#ff6780"/></linearGradient>
+  <linearGradient id="drink" x2="0" y2="1"><stop stop-color="#ff8964"/><stop offset=".45" stop-color="#fc4d69"/><stop offset="1" stop-color="#a9234c"/></linearGradient>
+  <path id="star" d="M0 -12Q1 -1 9 0Q1 1 0 12Q-1 1 -9 0Q-1 -1 0 -12Z"/>
+ </defs>
+ <g fill="#391525">
+  <!-- Swept-back hair and loose ends -->
+  <g id="tail">
+   <path d="M173 59C150 16 92 22 80 69C70 105 83 133 46 160C29 172 28 196 39 206Q34 183 59 176C22 211 69 234 90 219C71 219 62 202 83 188C121 163 106 137 123 125C109 145 140 175 112 194C157 175 119 93 160 77Z"/>
+   <path d="M83 57C49 93 83 133 41 152C96 130 56 96 96 55ZM83 184C61 225 126 223 88 255C118 240 105 220 97 206C87 190 121 164 101 139Q102 158 83 184Z"/>
+   <path fill="#7b2440" d="M153 48C115 22 86 65 90 105Q92 123 80 148C109 128 103 103 116 73Q128 46 153 48ZM52 200C49 169 80 178 96 148Q91 167 68 181Q54 190 52 200Z"/>
+   <path fill="#f66a75" d="M117 43Q83 54 83 100Q90 60 117 43Z"/>
+   <path d="M39 207C62 247 95 201 68 194M110 125C121 172 76 168 66 200" fill="none" stroke="#391525" stroke-width="2.4"/>
+  </g>
+  <!-- Far arm and soft shoulder, with the forearm pivoting at the elbow -->
+  <path class="ink" fill="url(#tan)" d="M226 150Q257 139 267 166C276 190 291 215 299 246Q305 261 289 271Q279 277 268 266Q253 245 234 217Z"/>
+  <path fill="#b74c48" d="M241 158C258 166 257 215 282 261Q266 251 245 230L234 191Z"/>
+  <path class="rim" d="M264 166Q287 219 292 236"/>
+  <g id="offer">
+   <path class="ink" fill="url(#lit)" d="M271 252C290 244 311 221 329 198L342 188L355 205C345 220 321 258 295 271C283 279 273 273 267 264"/>
+   <path d="M269 265C287 281 329 228 346 215Q325 250 297 267Q279 279 269 265Z" fill="#d55d51"/>
+   <path d="M271 253Q285 247 294 238" fill="none" stroke="#fda677" stroke-width="4.5"/>
+   <g id="carry">
+    <!-- Single takeaway cup, kept upright through the wrist motion -->
+    <path class="ink" fill="url(#lit)" d="M331 198Q336 192 338 181Q339 174 345 168Q348 166 350 171L348 182Q358 190 372 190L380 193L351 207Q347 210 344 216"/>
+    <g class="ink" stroke-width="3">
+     <path d="M361 131L372 93L378 95L367 132Z" fill="#fc6684" stroke-width="2.6"/>
+     <path d="M340 128H389L383 185Q382 190 364 189Q346 189 346 185Z" fill="#ffcd9b" stroke-width="3.2"/>
+     <path d="M343 134Q351 129 363 134T386 133L381 184Q367 188 348 184Z" fill="url(#drink)" stroke="none"/>
+     <path d="M345 135L352 133L358 140L350 146ZM360 135L370 133L371 142L363 144ZM374 139L383 135L384 144L378 147Z" fill="#ffa494" stroke="none"/>
+     <path d="M340 125Q341 118 347 118H383Q387 118 388 125" fill="#ffc694" stroke-width="2.9"/>
+     <rect x="336" y="123" rx="3.5" width="57" height="8" fill="#fff0cd" stroke-width="3"/>
+     <path d="M347 135L349 153M350 157L350 160" class="rim" stroke-width="2.2"/>
+     <use href="#star" transform="translate(366 158) scale(.84)" fill="#fff3d6" stroke="none"/>
+    </g>
+    <!-- Fingers curl around the bottom rim. -->
+    <path class="ink" fill="url(#lit)" d="M330 198Q337 188 345 184L355 177Q359 175 361 178Q362 180 355 186Q365 185 374 184L387 179C392 177 393 181 390 184L386 187Q389 190 384 193L380 195Q381 197 376 200L365 205Q358 208 352 209Q348 211 344 216" stroke-width="2.8"/>
+    <path class="fine" d="M386 187L375 192L363 194M380 195L372 198L365 199" stroke-width="1.7"/>
+    <path d="M331 196Q335 205 348 210L342 217Q329 213 325 203Z" fill="#ffe28d" stroke="#391525" stroke-width="2.5"/>
+   </g>
+  </g>
+  <!-- Neck and waist -->
+  <path class="ink" fill="url(#tan)" d="M173 102Q182 137 157 142C125 149 126 176 141 211C153 235 165 250 151 279Q140 300 120 323L257 331C247 304 231 283 237 249C242 223 263 213 253 181Q248 167 243 151C239 145 225 142 218 137Q210 130 218 106Z"/>
+  <path fill="#b64343" d="M171 130Q179 123 175 108L215 96L215 123Q198 155 171 130ZM143 187L239 233C225 250 170 226 176 272Q177 293 163 314L137 310C171 260 163 242 143 210Z"/>
+  <path fill="#ffb27b" d="M195 243Q191 272 219 295Q199 290 192 276Z"/>
+  <path fill="#a63938" d="M220 277Q223 268 225 279Q223 285 220 277Z"/>
+  <path d="M160 142Q174 164 203 169Q220 159 219 138" stroke="#9b393e" stroke-width="2.2" fill="none"/>
+  <path d="M162 141Q174 161 203 166Q217 158 218 139" stroke="#ffdf93" stroke-width="2.6" fill="none"/>
+  <use href="#star" transform="translate(203 168) scale(.55)" fill="#fff0ac"/>
+  <!-- Vintage halter and the curved high waist -->
+  <path class="ink" d="M156 143Q160 137 169 137Q161 176 175 192L160 210Q151 180 156 143ZM219 139L226 141L248 187L237 192Z" fill="#ff6d83" stroke-width="3"/>
+  <path class="ink" fill="url(#suit)" d="M142 203C148 195 153 180 158 161C197 166 199 209 218 210C225 193 225 175 239 166C248 180 269 198 260 216Q256 224 240 229L238 236Q188 248 149 229Z"/>
+  <path d="M152 210C161 221 193 227 209 211Q188 239 152 220ZM223 212Q246 228 259 205Q253 228 226 220Z" fill="#b8284c"/>
+  <path class="rim" d="M161 167C189 171 198 212 218 215M221 215C230 199 228 185 239 172M152 225Q186 241 237 232"/>
+  <path d="M215 212Q229 208 223 219L217 220Z" fill="#ffde8c" stroke="#461a29" stroke-width="2"/>
+  <path class="ink" d="M145 286Q192 315 240 285C253 296 268 324 272 370H92Q109 310 145 286Z" fill="#371629"/>
+  <path fill="#ff5277" d="M145 290Q197 316 239 289L245 297Q197 326 137 297Z"/>
+  <path d="M146 308Q129 320 123 343Q135 324 152 311Z" fill="#81304b"/>
+  <!-- Free arm rests lightly on the near hip. -->
+  <path class="ink" fill="url(#lit)" d="M157 143C131 143 121 165 110 178C94 198 73 214 62 232C58 240 60 246 70 251C91 262 115 274 132 278C141 281 147 286 153 290C157 293 160 291 158 288L149 280L162 288C166 290 168 287 165 284L154 275L166 282C171 284 172 279 168 277L156 268L167 270C171 270 174 266 169 264C159 260 148 256 136 258Q117 245 101 237C120 218 140 207 148 190Q156 168 157 143Z"/>
+  <path d="M155 145Q150 169 149 169L146 152" fill="#fca16e"/>
+  <path d="M68 247Q99 263 135 273Q144 280 153 286L136 277Q81 258 68 247Z" fill="#dc6856"/>
+  <path class="fine" d="M100 237L94 235M135 259L144 263"/>
+  <path d="M111 211L116 208L126 201M118 179Q139 146 150 150" stroke="#ffcd8d" fill="none" stroke-width="2.5"/>
+  <use href="#star" transform="translate(131 184) rotate(22) scale(.57)"/>
+  <use href="#star" transform="translate(120 190) scale(.29)"/>
+  <!-- Head turned toward the driver -->
+  <g transform="rotate(7 204 107)">
+   <path d="M150 87C133 65 147 34 179 28C207 20 235 34 245 57C258 92 229 109 207 120L175 127C158 121 149 111 150 87Z"/>
+   <path d="M158 43Q139 46 137 74" fill="none" stroke="#391525" stroke-width="12"/>
+   <path d="M157 44Q143 48 138 74" fill="none" stroke="#f64a75" stroke-width="6.1"/>
+   <ellipse cx="236" cy="105" rx="8" ry="14" fill="none" stroke="#391525" stroke-width="5"/>
+   <ellipse cx="236" cy="105" rx="8" ry="14" fill="none" stroke="#ffdc92" stroke-width="2.8"/>
+   <path class="ink" d="M165 84C160 55 187 42 214 43Q234 45 241 67Q242 78 240 89Q242 103 227 118Q217 130 206 127Q194 124 182 112Q177 106 173 100C158 99 154 81 165 84Z" fill="url(#lit)" stroke-width="3.2"/>
+   <path fill="#df6d59" d="M177 70Q182 111 210 125Q197 122 186 112L173 97Q167 101 163 89Q169 90 171 93Z"/>
+   <path d="M164 85Q171 81 175 91Q176 75 189 68C202 61 213 57 217 43C223 58 233 65 246 68C244 44 225 32 204 31Q156 30 151 75Q148 111 165 120Q155 98 164 85Z"/>
+   <path d="M218 41C206 73 172 62 179 103C169 86 175 76 185 67Z"/>
+   <path fill="#7d2843" d="M210 36Q177 40 163 76Q166 43 210 36ZM218 38Q238 43 243 62Q236 51 218 38Z"/>
+   <path d="M212 43C200 63 153 47 151 111C142 64 200 58 212 43Z" fill="#571931"/>
+   <g id="hoop" stroke-width="2.5">
+    <ellipse cx="172" cy="108" rx="9" ry="15" stroke="#391525" stroke-width="5" fill="none"/>
+    <ellipse cx="172" cy="108" rx="9" ry="15" stroke="#ffdc8a" fill="none"/>
+    <circle cx="172" cy="94" r="3.6" fill="#fff1bb"/>
+   </g>
+   <!-- Soft brows and a smile -->
+   <path d="M184 77Q191 68 204 76Q205 79 201 77Q192 74 184 77ZM223 75Q234 68 238 76Q232 72 225 77Q222 78 223 75Z"/>
+   <!-- Laughing eyes, with the nearer one facing the customer. -->
+   <path d="M187 84Q193 79 205 86Q199 92 187 84Z" fill="#fff6d4"/>
+   <ellipse cx="196.5" cy="85" rx="3.8" ry="3.65"/>
+   <circle cx="195.25" cy="84.5" r="1.05" fill="#fffad7"/>
+   <path d="M181 81Q185 84 189 82Q199 79 205 86Q198 82 192 84Q186 87 181 81Z"/>
+   <path d="M185 80L194 82Q187 85 185 80M221 87Q225 84 230 84Q236 85 240 80Q237 88 229 87Q225 86 221 87Z"/>
+   <path d="M190 92Q193 94 197 93M225 91Q229 92 233 90" stroke="#dc6a58" stroke-width="1.2" fill="none"/>
+   <ellipse cx="191" cy="96" rx="6.5" ry="2.5" fill="#f17564" opacity=".65"/>
+   <ellipse cx="232" cy="94" rx="4" ry="2.8" fill="#f77864" opacity=".65"/>
+   <circle cx="188" cy="100" r="1.05"/>
+   <path d="M215 87Q216 94 218 95Q217 99 212 97L215 96Z" fill="#d26651"/>
+   <path d="M209 97Q211 99 214 98" stroke="#a44442" stroke-width="1.16" fill="none"/>
+   <path d="M201 104Q206 106 210 104L214 105Q216 103 219 104L226 102Q222 110 216 112C209 114 206 109 201 104Z" fill="#c62951"/>
+   <path d="M199 102Q211 110 227 101Q218 110 208 107Q201 105 199 102Z"/>
+   <path d="M209 109Q212 110 215 109" stroke="#ff8c85" stroke-width="1.2" fill="none"/>
+  </g>
+  <use href="#star" id="spark" x="405" y="138" class="glint"/>
+  <use href="#star" transform="translate(320 105) scale(.57)" class="glint"/>
+ </g>
+</svg>

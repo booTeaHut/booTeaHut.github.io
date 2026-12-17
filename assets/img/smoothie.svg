@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 138" aria-hidden="true">
+ <defs>
+  <path id="spark" d="M0 -11Q1 -1 8 0Q1 1 0 11Q-1 1 -8 0Q-1 -1 0 -11Z" fill="#fff8df"/>
+  <g id="ice" fill="#fff2c9" fill-opacity=".5" stroke="#fff8db" stroke-width="1.5"><rect width="19" height="18" rx="4"/><path fill="none" d="M4 10V4H9"/></g>
+  <path id="cup" d="M40 44H108L100 118Q99 126 74 126Q49 126 48 118Z"/>
+  <clipPath id="fill"><use href="#cup"/></clipPath>
+ </defs>
+ <use href="#spark" transform="translate(20 74) scale(.85)"/><use href="#spark" x="125" y="44"/><use href="#spark" transform="translate(118 61) scale(.47)"/>
+ <ellipse cx="75" cy="126" rx="40" ry="5" fill="#260c1e" opacity=".5"/>
+ <g stroke="#351323" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-5 74 77)">
+ <rect x="76" y="6" width="8" height="58" transform="rotate(18 80 50)" rx="2" fill="#ea3d60"/>
+ <use href="#cup" fill="#ffb736"/>
+ <g clip-path="url(#fill)" stroke="none">
+  <path d="M40 63Q60 97 115 69Q65 115 40 86ZM44 94Q61 117 107 92L102 116Q48 128 44 94" fill="#d93850"/><path fill="#ffdf69" d="M44 55Q72 70 112 51L93 65L63 68Z"/>
+  <path fill="#ffecd4" d="M42 46L51 119L57 121L49 46Z" opacity=".42"/>
+  <path fill="#2b0718" d="M98 46L92 122L101 119L108 46Z" opacity=".17"/>
+  <path stroke="#fff9e6" d="M51 60L53 79M54 89L55 100" fill="none"/>
+ </g>
+ <use href="#cup" fill="none"/>
+ <path d="M39 43Q38 20 62 24Q70 9 83 26Q104 16 108 45Z" fill="#ffbd30"/><path d="M45 42Q48 27 61 31M68 27Q73 22 75 26M86 32Q93 26 99 34" stroke="#ffe492" fill="none"/><path d="M40 44Q39 54 47 55T59 64Q62 67 66 61Q68 49 83 54Q89 58 92 66T101 56Q101 52 110 50V42Z" fill="#eb324c"/><rect x="35" y="39" width="77" height="9" rx="4" fill="#fff0c5"/>
+ </g></g>
+</svg>

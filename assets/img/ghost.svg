@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 132" role="img" aria-label="Boo winking">
+  <path fill="#FFF6E4" stroke="#391621" stroke-width="5" stroke-linejoin="round" d="M9 89Q20 78 21 52C24 -14 108 -8 108 58Q108 84 121 95C129 106 113 112 100 107Q92 128 73 117C65 129 48 129 42 115Q24 124 21 105C7 107 0 98 9 89Z"/>
+  <g fill="#391621"><ellipse cx="47" cy="54" rx="6.5" ry="10"/><path d="M73 57C75 47 83 44 90 46Q92 48 89 50Q83 50 79 55Q87 54 90 61Q90 64 87 63Q82 58 75 60Q72 60 73 57Z"/></g>
+  <path stroke="#391621" stroke-width="4" fill="none" stroke-linecap="round" d="M55 69Q61 77 67 69"/>
+  <g fill="#ff7890"><ellipse cx="36" cy="68" rx="7" ry="3.5"/><ellipse cx="88" cy="68" rx="7" ry="3.5"/></g>
+</svg>
